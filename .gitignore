@@ -1,0 +1,19 @@
+# Personal images
+Images/
+interface.png
+
+# OCR output / verification artifacts
+verification_artifacts/
+verification_exports/
+verification_exports_quick/
+verification_exports_quick_tabs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
